@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BUCHA | Burek no Porto</title>
+  <meta name="description" content="BUCHA, burek no Porto.">
+  <meta name="theme-color" content="#0E0E0E">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=10">
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="gBurek" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#7E4512"/>
+        <stop offset="10%" stop-color="#C47F33"/>
+        <stop offset="28%" stop-color="#E9B25E"/>
+        <stop offset="42%" stop-color="#F8D892"/>
+        <stop offset="60%" stop-color="#DFA151"/>
+        <stop offset="84%" stop-color="#A9652A"/>
+        <stop offset="100%" stop-color="#673610"/>
+      </linearGradient>
+      <radialGradient id="gCheese" cx="45%" cy="40%" r="65%">
+        <stop offset="0%" stop-color="#FFFDF2"/>
+        <stop offset="60%" stop-color="#FFF1C6"/>
+        <stop offset="100%" stop-color="#F2D88E"/>
+      </radialGradient>
+      <linearGradient id="gPaper" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#D9D5CB"/>
+        <stop offset="35%" stop-color="#FBFAF6"/>
+        <stop offset="70%" stop-color="#F1EEE6"/>
+        <stop offset="100%" stop-color="#CFCABF"/>
+      </linearGradient>
+      <linearGradient id="gKraft" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#A9804F"/>
+        <stop offset="40%" stop-color="#D2AC7A"/>
+        <stop offset="100%" stop-color="#9C7344"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <header class="header" id="top">
+    <div class="header__inner container">
+      <a href="#top" class="logo" aria-label="BUCHA">
+        <span class="logo__text">BUCHA</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#menu" class="nav__link" data-i18n="nav.menu">Menu</a>
+        <a href="#sobre" class="nav__link" data-i18n="nav.about">Sobre nós</a>
+        <a href="#localizacao" class="nav__link" data-i18n="nav.location">Localização</a>
+        <a href="#contacto" class="nav__link" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Language">
+          <button class="lang__btn" data-lang="pt">PT</button>
+          <button class="lang__btn" data-lang="en">EN</button>
+        </div>
+        <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__inner container">
+        <div class="hero__copy">
+          <p class="eyebrow reveal" data-i18n="hero.eyebrow">Porto</p>
+          <h1 class="hero__title reveal">
+            <span data-i18n="hero.title1">Burek</span>
+            <span class="hero__title--outline" data-i18n="hero.title2">a sério.</span>
+          </h1>
+          <p class="hero__lead reveal" data-i18n="hero.lead">Lorem ipsum dolor sit amet.</p>
+          <div class="hero__ctas reveal">
+            <a href="#menu" class="btn btn--primary" data-i18n="hero.cta1">Ver o menu</a>
+            <a href="#localizacao" class="btn btn--ghost" data-i18n="hero.cta2">Onde estamos</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="hero__blob"></div>
+          <div class="hero__burek"><svg class="scene" id="heroScene" viewBox="0 0 700 850"></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" data-i18n-marquee></div>
+    </div>
+
+    <section class="explode" id="explode">
+      <div class="explode__sticky">
+        <div class="container explode__inner">
+          <div class="explode__copy">
+            <p class="eyebrow" data-i18n="explode.eyebrow">Por dentro</p>
+            <h2 class="section__title" data-i18n="explode.title">Camada a camada.</h2>
+            <p data-i18n="explode.text">Lorem ipsum dolor sit amet.</p>
+          </div>
+
+          <div class="explode__stage" aria-hidden="true">
+            <svg class="scene" id="explodeScene" viewBox="0 0 700 850"></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="sobre">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <div class="photo-ph photo-ph--tall">
+            <span data-i18n="ph.photo">Fotografia</span>
+          </div>
+        </div>
+        <div class="about__copy">
+          <p class="eyebrow reveal" data-i18n="about.eyebrow">Sobre nós</p>
+          <h2 class="section__title reveal" data-i18n="about.title">Sobre nós.</h2>
+          <p class="reveal" data-i18n="about.p1">Lorem ipsum dolor sit amet.</p>
+          <p class="reveal" data-i18n="about.p2">Lorem ipsum dolor sit amet.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="menu__head">
+          <div>
+            <p class="eyebrow reveal" data-i18n="menu.eyebrow">Menu</p>
+            <h2 class="section__title reveal" data-i18n="menu.title">O nosso menu.</h2>
+          </div>
+          <div class="tabs reveal" role="tablist">
+            <button class="tab is-active" role="tab" data-cat="burek" data-i18n="menu.tab1">Burek</button>
+            <button class="tab" role="tab" data-cat="drinks" data-i18n="menu.tab2">Bebidas</button>
+          </div>
+        </div>
+        <p class="menu__intro reveal" data-i18n="menu.intro">Lorem ipsum dolor sit amet.</p>
+        <div class="menu__grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <section class="section location" id="localizacao">
+      <div class="container location__grid">
+        <div class="location__info">
+          <p class="eyebrow reveal" data-i18n="loc.eyebrow">Localização</p>
+          <h2 class="section__title reveal" data-i18n="loc.title">Encontra-nos no Porto.</h2>
+          <p class="reveal" data-i18n="loc.text">Lorem ipsum dolor sit amet.</p>
+
+          <div class="info-card reveal">
+            <div class="info-card__row">
+              <span class="info-card__label" data-i18n="loc.address">Morada</span>
+              <span>Rua Lorem Ipsum, 123<br>4000-000 Porto</span>
+            </div>
+            <div class="info-card__row">
+              <span class="info-card__label" data-i18n="loc.hours">Horário</span>
+              <span>
+                <span data-i18n="loc.days1">Segunda a Sexta</span><br>
+                <strong>11:00 <span data-i18n="loc.to">às</span> 23:00</strong><br>
+                <span data-i18n="loc.days2">Sábado e Domingo</span><br>
+                <strong>10:00 <span data-i18n="loc.to">às</span> 00:00</strong>
+              </span>
+            </div>
+            <div class="info-card__row">
+              <span class="info-card__label" data-i18n="loc.status">Agora</span>
+              <span class="status" id="openStatus">...</span>
+            </div>
+          </div>
+
+          <a class="btn btn--primary reveal" href="https://www.google.com/maps/search/?api=1&query=Porto%2C+Portugal" target="_blank" rel="noopener" data-i18n="loc.cta">Como chegar</a>
+        </div>
+        <div class="location__map reveal">
+          <iframe
+            title="Mapa"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-8.6250%2C41.1400%2C-8.5950%2C41.1560&amp;layer=mapnik&amp;marker=41.1480%2C-8.6100"
+            loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" id="contacto">
+      <div class="container cta-band__inner">
+        <h2 class="cta-band__title reveal" data-i18n="cta.title">Tens fome?</h2>
+        <p class="reveal" data-i18n="cta.text">Lorem ipsum dolor sit amet.</p>
+        <div class="cta-band__actions reveal">
+          <a class="btn btn--dark" href="mailto:ola@bucha.pt">ola@bucha.pt</a>
+          <a class="btn btn--outline-dark" href="https://instagram.com/" target="_blank" rel="noopener">@bucha.porto</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="logo__text logo__text--lg">BUCHA</span>
+        <p data-i18n="footer.tag">Lorem ipsum dolor sit amet.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.explore">Explorar</h4>
+        <a href="#menu" data-i18n="nav.menu">Menu</a>
+        <a href="#sobre" data-i18n="nav.about">Sobre nós</a>
+        <a href="#localizacao" data-i18n="nav.location">Localização</a>
+      </div>
+      <div>
+        <h4 data-i18n="footer.info">Informação</h4>
+        <a href="#" data-i18n="footer.faq">FAQ</a>
+        <a href="#" data-i18n="footer.privacy">Privacidade</a>
+        <a href="#" data-i18n="footer.complaints">Livro de Reclamações</a>
+      </div>
+      <div>
+        <h4 data-i18n="footer.follow">Segue-nos</h4>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>BUCHA © <span id="year"></span></span>
+      <a href="#top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js?v=10"></script>
+  <script src="js/main.js?v=10"></script>
+</body>
+</html>

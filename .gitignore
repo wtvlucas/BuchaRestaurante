@@ -1,0 +1,16 @@
+# Configuração local (Claude, editores)
+.claude/
+.vscode/
+.idea/
+
+# Ficheiros do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporários e segredos
+*.log
+*.tmp
+.env
+.env.*
+node_modules/
